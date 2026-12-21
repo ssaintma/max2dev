@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentions légales | MAX2DEV</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236366f1'/><text x='50%' y='58%' text-anchor='middle' font-family='Arial' font-weight='700' font-size='16' fill='white'>M²</text></svg>">
+  <style>
+    :root {
+      --bg: #0b1020; --card: rgba(255,255,255,.04); --border: rgba(255,255,255,.09);
+      --text: #e6e8f0; --muted: #9aa3bd; --link: #a5b4fc; --accent: #6366f1; --accent-2: #22d3ee;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f7f8fc; --card: #fff; --border: #e3e6ef; --text: #141827; --muted: #5b6478; --link: #4f46e5; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    nav { border-bottom: 1px solid var(--border); }
+    nav .container { display: flex; align-items: center; justify-content: space-between; height: 64px; max-width: 1080px; }
+    nav a { color: inherit; text-decoration: none; }
+    .logo { font-weight: 800; letter-spacing: .08em; }
+    .logo span { color: var(--accent); }
+    .back { color: var(--muted); font-size: .95rem; }
+    .back:hover { color: var(--text); }
+    main { padding: 64px 0; }
+    h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; letter-spacing: -.02em; margin-bottom: 40px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+    h2 { font-size: 1.2rem; margin-bottom: 14px; }
+    p + p { margin-top: 12px; }
+    main a { color: var(--link); }
+    dl { display: grid; grid-template-columns: 220px 1fr; gap: 10px 20px; }
+    dt { color: var(--muted); }
+    dd { overflow-wrap: anywhere; }
+    footer { padding: 0 0 48px; color: var(--muted); font-size: .85rem; text-align: center; }
+    @media (max-width: 600px) {
+      dl { grid-template-columns: 1fr; gap: 2px; }
+      dd { margin-bottom: 12px; }
+      section { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="./" class="logo">MAX<span>2</span>DEV</a>
+    <a href="./" class="back">← Retour au site</a>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    <h1>Mentions légales</h1>
+
+    <section>
+      <h2>Éditeur du site</h2>
+      <dl>
+        <dt>Dénomination sociale</dt><dd>SAINT MAXIN MAX2DEV</dd>
+        <dt>Forme juridique</dt><dd>Société à responsabilité limitée à associé unique (EURL)</dd>
+        <dt>Capital social</dt><dd>1 000 €</dd>
+        <dt>RCS</dt><dd>Lille Métropole 819 904 988</dd>
+        <dt>SIRET</dt><dd>819 904 988 00030</dd>
+        <dt>TVA intracommunautaire</dt><dd>FR34 819904988</dd>
+        <dt>E-mail</dt><dd><a href="mailto:contact@max2dev.com">contact@max2dev.com</a></dd>
+        <dt>Directeur de la publication</dt><dd>Steeve Saint Maxin, gérant</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Hébergeur</h2>
+      <dl>
+        <dt>Société</dt><dd>GitHub, Inc. (service GitHub Pages)</dd>
+        <dt>Adresse</dt><dd>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
+        <dt>Contact</dt><dd><a href="https://support.github.com" target="_blank" rel="noopener">support.github.com</a></dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Données personnelles</h2>
+      <p>Ce site ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne comporte aucun formulaire.</p>
+      <p>Lors de votre visite, votre adresse IP est transmise à GitHub, qui héberge le site, et à Simple Icons (cdn.simpleicons.org), qui fournit les logos affichés sur la page d'accueil. GitHub peut conserver cette adresse pour des raisons de sécurité, comme l'indique sa <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité</a>.</p>
+      <p>Si vous écrivez à l'adresse de contact, les informations transmises servent uniquement à répondre à votre demande. Vous pouvez demander à y accéder, à les rectifier ou à les supprimer en écrivant à <a href="mailto:contact@max2dev.com">contact@max2dev.com</a>. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr" target="_blank" rel="noopener">CNIL</a>.</p>
+    </section>
+
+    <section>
+      <h2>Propriété intellectuelle</h2>
+      <p>Les textes et la photographie de ce site ne peuvent être reproduits sans autorisation préalable. Les marques et logos des outils cités appartiennent à leurs propriétaires respectifs.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="container">MAX2DEV — SIRET 819 904 988 00030</div>
+</footer>
+
+</body>
+</html>
