@@ -7,7 +7,6 @@
   <meta name="description" content="MAX2DEV — Lead Engineer Java / Spring Boot & Kafka freelance basé à Lille. Développement, architecture événementielle, méthodologie et encadrement d'équipe.">
   <meta property="og:title" content="MAX2DEV — Steeve Saint Maxin">
   <meta property="og:description" content="Lead Engineer Java / Spring Boot freelance.">
-  <meta property="og:image" content="images/portrait.jpg">
   <meta property="og:locale" content="fr_FR">
   <meta name="theme-color" content="#0b1020">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236366f1'/><text x='50%' y='58%' text-anchor='middle' font-family='Arial' font-weight='700' font-size='16' fill='white'>M²</text></svg>">
@@ -60,13 +59,14 @@
     nav ul a:hover { color: var(--text); }
 
     /* Hero */
-    .hero { padding: 96px 0 80px; position: relative; overflow: hidden; }
+    .hero { padding: 96px 0 80px; position: relative; overflow: hidden; text-align: center; }
     .hero::before {
       content: ""; position: absolute; inset: -40% -20% auto auto; width: 700px; height: 700px;
       background: radial-gradient(circle, color-mix(in srgb, var(--accent) 35%, transparent), transparent 65%);
       filter: blur(40px); z-index: -1;
     }
-    .hero .container { display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; align-items: center; }
+    .hero .lead { margin-inline: auto; }
+    .hero .cta { justify-content: center; }
     .badge {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px;
@@ -86,21 +86,6 @@
     .btn-primary:hover { transform: translateY(-2px); }
     .btn-ghost { border: 1px solid var(--border); background: var(--card); }
     .btn-ghost:hover { border-color: var(--accent); }
-    .portrait {
-      justify-self: center; width: 320px; position: relative; padding: 3px; border-radius: 28px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      box-shadow: 0 30px 70px -25px color-mix(in srgb, var(--accent) 70%, transparent);
-    }
-    .portrait img {
-      display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%;
-      border-radius: 25px; filter: saturate(.85) contrast(1.05);
-    }
-    .portrait::after {
-      content: ""; position: absolute; inset: 3px; border-radius: 25px; pointer-events: none;
-      background:
-        linear-gradient(150deg, color-mix(in srgb, var(--accent) 30%, transparent), transparent 45%),
-        linear-gradient(to top, color-mix(in srgb, var(--bg) 45%, transparent), transparent 30%);
-    }
 
     /* Sections */
     section { padding: 80px 0; }
@@ -179,9 +164,8 @@
 
     /* Responsive */
     @media (max-width: 860px) {
-      .hero .container, .about .container { grid-template-columns: 1fr; }
-      .portrait { width: 220px; order: -1; }
-      .hero { padding-top: 56px; text-align: center; }
+      .about .container { grid-template-columns: 1fr; }
+      .hero { padding-top: 56px; }
       .lead { margin-inline: auto; }
       .cta { justify-content: center; }
       .grid { grid-template-columns: 1fr; }
@@ -214,7 +198,6 @@
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/ssaintma" target="_blank" rel="noopener">Voir mon LinkedIn</a>
       </div>
     </div>
-    <div class="portrait"><img src="images/portrait.jpg" alt="Portrait de Steeve Saint Maxin" width="640" height="853"></div>
   </div>
 </header>
 
